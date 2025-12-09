@@ -1,0 +1,7 @@
+{
+    "python.analysis.extraPaths": [
+        "C:/Users/hilmy/AppData/Local/Programs/Python/Python312/Lib/site-packages"
+    ],
+    "python.analysis.indexing": true,
+    "python.analysis.typeCheckingMode": "basic"
+}
